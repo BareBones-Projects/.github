@@ -1,2 +1,2 @@
-## Hi there 👋
+## WELCOME TO BAREBONES PROJECTS
 
